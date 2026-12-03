@@ -32,6 +32,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@flydotio/dockerfile": "^0.7.15",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
